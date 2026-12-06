@@ -41,9 +41,6 @@ importers:
       astro-icon:
         specifier: ^1.2.0
         version: 1.2.0
-      astro-navbar:
-        specifier: ^2.4.0
-        version: 2.4.0
       astro-seo:
         specifier: ^1.2.0
         version: 1.2.0
@@ -874,9 +871,6 @@ packages:
   astro-icon@1.2.0:
     resolution: {integrity: sha512-0848V2WZuTPhqGSqLeZimLJZ5wmamMtWYzvA2kvg8s2DrUPZ3/nrTcHJWN0eJHt62jy7uvNxgTNiUJGIr7JNxg==}
     engines: {node: '>=22.12.0'}
-
-  astro-navbar@2.4.0:
-    resolution: {integrity: sha512-UhQnU8lz3a0NKL5gTBXFwYg1CVzP/DNlw1z6qW7f9Q1j33oMHdjwX/TmC2/xkJTKeq4a2RxgaqeJ+6CxCxRELg==}
 
   astro-seo@1.2.0:
     resolution: {integrity: sha512-ZqS2ZLKJ9GZwcONho9W95xkGBWuPpikTsMBzjuq/6CKtKUEgMDbSZkoLwoZsmLVq/p52T4z7JwgjC3AtMg7Trg==}
@@ -2357,8 +2351,6 @@ snapshots:
       '@iconify/tools': 5.0.14
       '@iconify/types': 2.0.0
       '@iconify/utils': 3.1.7
-
-  astro-navbar@2.4.0: {}
 
   astro-seo@1.2.0: {}
 

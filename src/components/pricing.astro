@@ -3,35 +3,35 @@ import { SITE } from "@/utils/constants.js";
 ---
 
 <section class="py-20 md:py-28 border-b border-zinc-200 dark:border-zinc-800/80 transition-colors">
-  <div class="max-w-6xl mx-auto px-5">
+  <div class="max-w-6xl mx-auto sm:px-5">
     <div class="max-w-2xl mx-auto mb-16 text-center">
-      <h2 class="text-xs uppercase tracking-widest text-zinc-500 font-mono mb-3">Стоимость</h2>
-      <h3 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
+      <p class="text-xs uppercase tracking-widest text-zinc-500 font-mono mb-3">Стоимость</p>
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
         Честная цена без скрытых условий
-      </h3>
+      </h1>
       <p class="mt-4 text-zinc-600 dark:text-zinc-400">
         Никаких ежемесячных подписок. Платите один раз — программа остается у вас навсегда.
       </p>
     </div>
 
     <!-- Pricing Cards Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch mb-16">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-16">
       
       <!-- Card 1: Основная цена -->
-      <div class="rounded-2xl border border-zinc-200 bg-white shadow-xl dark:border-zinc-800 dark:bg-zinc-900/60 p-8 flex flex-col justify-between relative">
+      <div class="rounded-2xl border border-zinc-200 bg-white shadow-xl dark:border-zinc-800 dark:bg-zinc-900/60 p-5 sm:p-8 lg:p-6 xl:p-8 flex flex-col justify-between relative">
         <div class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:border-zinc-700 dark:text-zinc-300 text-xs font-mono">
           Основная цена
         </div>
 
         <div>
           <div class="mb-6">
-            <h4 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">{SITE.name}</h4>
+            <h2 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">{SITE.name}</h2>
             <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Лицензия на 1 компьютер</p>
           </div>
 
-          <div class="flex items-baseline gap-2 mb-8 pb-6 border-b border-zinc-200 dark:border-zinc-800">
-            <span class="text-4xl font-bold text-zinc-900 dark:text-zinc-100 tracking-tight font-mono">5 900 ₽</span>
-            <span class="text-sm text-zinc-500">разово</span>
+          <div class="flex flex-wrap items-baseline gap-x-2 gap-y-1 mb-8 pb-6 border-b border-zinc-200 dark:border-zinc-800">
+            <span class="whitespace-nowrap text-4xl font-bold text-zinc-900 dark:text-zinc-100 tracking-tight font-mono">{SITE.price}</span>
+            <span class="text-sm text-zinc-500 dark:text-zinc-400">разово</span>
           </div>
 
           <ul class="space-y-4 mb-8 text-sm text-zinc-700 dark:text-zinc-300">
@@ -58,20 +58,20 @@ import { SITE } from "@/utils/constants.js";
       </div>
 
       <!-- Card 2: Второй компьютер -->
-      <div class="rounded-2xl border border-zinc-200 bg-white shadow-xl dark:border-zinc-800 dark:bg-zinc-900/60 p-8 flex flex-col justify-between relative">
+      <div class="rounded-2xl border border-zinc-200 bg-white shadow-xl dark:border-zinc-800 dark:bg-zinc-900/60 p-5 sm:p-8 lg:p-6 xl:p-8 flex flex-col justify-between relative">
         <div class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:border-zinc-700 dark:text-zinc-300 text-xs font-mono">
           Доп. место
         </div>
 
         <div>
           <div class="mb-6">
-            <h4 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">Второй компьютер</h4>
+            <h2 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">Второй компьютер</h2>
             <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Для той же торговой точки</p>
           </div>
 
-          <div class="flex items-baseline gap-2 mb-8 pb-6 border-b border-zinc-200 dark:border-zinc-800">
-            <span class="text-4xl font-bold text-zinc-900 dark:text-zinc-100 tracking-tight font-mono">2 900 ₽</span>
-            <span class="text-sm text-zinc-500">разово</span>
+          <div class="flex flex-wrap items-baseline gap-x-2 gap-y-1 mb-8 pb-6 border-b border-zinc-200 dark:border-zinc-800">
+            <span class="whitespace-nowrap text-4xl font-bold text-zinc-900 dark:text-zinc-100 tracking-tight font-mono">2 900 ₽</span>
+            <span class="text-sm text-zinc-500 dark:text-zinc-400">разово</span>
           </div>
 
           <ul class="space-y-4 mb-8 text-sm text-zinc-700 dark:text-zinc-300">
@@ -94,20 +94,20 @@ import { SITE } from "@/utils/constants.js";
       </div>
 
       <!-- Card 3: Настройка под ключ -->
-      <div class="rounded-2xl border-2 border-emerald-500/80 bg-white shadow-xl dark:border-emerald-500/60 dark:bg-zinc-900/60 p-8 flex flex-col justify-between relative">
-        <div class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-emerald-500 text-white dark:bg-emerald-600 text-xs font-mono font-medium">
+      <div class="rounded-2xl border-2 border-emerald-500/80 bg-white shadow-xl dark:border-emerald-500/60 dark:bg-zinc-900/60 p-5 sm:p-8 lg:p-6 xl:p-8 flex flex-col justify-between relative">
+        <div class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-emerald-700 text-white dark:bg-emerald-700 text-xs font-mono font-medium">
           Популярное
         </div>
 
         <div>
           <div class="mb-6">
-            <h4 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">Настройка под ключ</h4>
+            <h2 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">Настройка под ключ</h2>
             <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Полный комплекс услуг</p>
           </div>
 
-          <div class="flex items-baseline gap-2 mb-8 pb-6 border-b border-zinc-200 dark:border-zinc-800">
-            <span class="text-4xl font-bold text-zinc-900 dark:text-zinc-100 tracking-tight font-mono">8 900 ₽</span>
-            <span class="text-sm text-zinc-500">разово</span>
+          <div class="flex flex-wrap items-baseline gap-x-2 gap-y-1 mb-8 pb-6 border-b border-zinc-200 dark:border-zinc-800">
+            <span class="whitespace-nowrap text-4xl font-bold text-zinc-900 dark:text-zinc-100 tracking-tight font-mono">8 900 ₽</span>
+            <span class="text-sm text-zinc-500 dark:text-zinc-400">разово</span>
           </div>
 
           <ul class="space-y-4 mb-8 text-sm text-zinc-700 dark:text-zinc-300">
@@ -128,7 +128,7 @@ import { SITE } from "@/utils/constants.js";
 
         <a
           href="/buy"
-          class="w-full inline-flex items-center justify-center py-3 px-4 text-sm font-medium text-white bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-500 dark:hover:bg-emerald-600 rounded-md transition-colors text-center shadow-sm">
+          class="w-full inline-flex items-center justify-center py-3 px-4 text-sm font-medium text-white bg-emerald-700 hover:bg-emerald-800 rounded-md transition-colors text-center shadow-sm">
           Заказать настройку
         </a>
       </div>
@@ -136,11 +136,11 @@ import { SITE } from "@/utils/constants.js";
     </div>
 
     <!-- What happens after a year section -->
-    <div class="max-w-3xl mx-auto rounded-2xl border border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900/40 p-8 text-left">
-      <h4 class="text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-4 flex items-center gap-2">
+    <div class="max-w-3xl mx-auto rounded-2xl border border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900/40 p-5 sm:p-8 text-left">
+      <h2 class="text-xl font-bold text-zinc-900 dark:text-zinc-100 mb-4 flex items-center gap-2">
         <svg class="w-6 h-6 text-emerald-600 dark:text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
         Что будет через год?
-      </h4>
+      </h2>
       <ul class="space-y-3 text-sm text-zinc-700 dark:text-zinc-300">
         <li class="flex items-start gap-3">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span>

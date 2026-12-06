@@ -3,9 +3,9 @@ import { SITE } from "@/utils/constants.js";
 ---
 
 <section class="pt-20 pb-16 md:pt-28 md:pb-24 border-b border-zinc-200 dark:border-zinc-800/80 transition-colors">
-  <div class="max-w-4xl mx-auto px-5 text-center">
+  <div class="max-w-4xl mx-auto sm:px-5 text-center">
     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-100 border border-zinc-200 text-xs text-zinc-700 dark:bg-zinc-900 dark:border-zinc-800 dark:text-zinc-400 mb-8">
-      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+      <span class="w-2 h-2 shrink-0 rounded-full bg-emerald-500 motion-safe:animate-pulse"></span>
       <span>Windows 10 / 11 • Работает без интернета</span>
     </div>
 
@@ -33,20 +33,20 @@ import { SITE } from "@/utils/constants.js";
 
     <!-- App UI Preview Mockup -->
     <div class="mt-16 rounded-xl border border-zinc-200 bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900/50 p-2 sm:p-4 shadow-2xl backdrop-blur">
-      <div class="flex items-center justify-between pb-3 mb-3 border-b border-zinc-200 dark:border-zinc-800 px-2">
+      <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 pb-3 mb-3 border-b border-zinc-200 dark:border-zinc-800 px-2 text-left">
         <div class="flex items-center gap-2">
-          <div class="w-3 h-3 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
-          <div class="w-3 h-3 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
-          <div class="w-3 h-3 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
-          <span class="text-xs text-zinc-500 font-mono ml-2">express-nakladnaya.exe — Режим продаж</span>
+          <div class="size-3 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+          <div class="size-3 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+          <div class="size-3 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+          <span class="text-xs text-zinc-600 dark:text-zinc-400 font-mono ml-2">Режим продаж</span>
         </div>
-        <div class="flex items-center gap-2 text-xs text-emerald-600 dark:text-emerald-400 font-mono">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-          База: Локальная (SQLite)
+        <div class="flex items-center gap-2 text-xs text-emerald-700 dark:text-emerald-400 font-mono">
+          <span class="size-1.5 shrink-0 rounded-full bg-emerald-500"></span>
+          Работает без интернета
         </div>
       </div>
 
-      <div class="bg-white dark:bg-zinc-950 rounded-lg border border-zinc-200 dark:border-zinc-800/80 p-4 sm:p-6 text-left font-mono text-xs sm:text-sm text-zinc-700 dark:text-zinc-300 space-y-4 shadow-inner">
+      <div class="bg-white dark:bg-zinc-950 rounded-lg border border-zinc-200 dark:border-zinc-800/80 p-3 sm:p-6 text-left font-mono text-xs sm:text-sm text-zinc-700 dark:text-zinc-300 space-y-4 shadow-inner">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-zinc-100 dark:border-zinc-900">
           <div>
             <span class="text-zinc-400 dark:text-zinc-500">Накладная №:</span> <span class="text-zinc-900 dark:text-zinc-100 font-bold">#142</span>
@@ -59,31 +59,35 @@ import { SITE } from "@/utils/constants.js";
           </div>
         </div>
 
-        <div class="space-y-2">
-          <div class="text-zinc-400 dark:text-zinc-500 text-xs uppercase tracking-wider">Товары в накладной:</div>
-          <div class="grid grid-cols-12 gap-2 text-zinc-500 dark:text-zinc-400 pb-1 border-b border-zinc-100 dark:border-zinc-900 text-xs">
-            <div class="col-span-6">Наименование</div>
-            <div class="col-span-2 text-right">Кол-во</div>
-            <div class="col-span-2 text-right">Цена</div>
-            <div class="col-span-2 text-right">Сумма</div>
-          </div>
-          <div class="grid grid-cols-12 gap-2 text-zinc-800 dark:text-zinc-200 py-1 text-xs">
-            <div class="col-span-6 truncate">1. Краска интерьерная белая 9л</div>
-            <div class="col-span-2 text-right">2 шт</div>
-            <div class="col-span-2 text-right">1 450 ₽</div>
-            <div class="col-span-2 text-right font-bold">2 900 ₽</div>
-          </div>
-          <div class="grid grid-cols-12 gap-2 text-zinc-800 dark:text-zinc-200 py-1 text-xs">
-            <div class="col-span-6 truncate">2. Валик малярный профи 250мм</div>
-            <div class="col-span-2 text-right">1 шт</div>
-            <div class="col-span-2 text-right">350 ₽</div>
-            <div class="col-span-2 text-right font-bold">350 ₽</div>
-          </div>
-        </div>
+        <table class="w-full font-sans text-xs tabular-nums sm:font-mono">
+          <caption class="pb-2 text-left text-zinc-500 dark:text-zinc-400 uppercase tracking-wider">Товары в накладной</caption>
+          <thead class="border-b border-zinc-100 dark:border-zinc-900 text-zinc-500 dark:text-zinc-400 [&>tr>th]:pb-1 [&>tr>th]:font-normal">
+            <tr>
+              <th scope="col" class="w-full text-left">Товар</th>
+              <th scope="col" class="pl-1.5 text-right whitespace-nowrap">Кол-во</th>
+              <th scope="col" class="pl-1.5 text-right">Цена</th>
+              <th scope="col" class="pl-1.5 text-right">Сумма</th>
+            </tr>
+          </thead>
+          <tbody class="align-top text-zinc-800 dark:text-zinc-200 [&>tr>td]:py-1">
+            <tr>
+              <td class="wrap-anywhere">Краска интерьерная белая 9 л</td>
+              <td class="pl-1.5 text-right whitespace-nowrap">2 шт</td>
+              <td class="pl-1.5 text-right whitespace-nowrap">1 450 ₽</td>
+              <td class="pl-1.5 text-right font-bold whitespace-nowrap">2 900 ₽</td>
+            </tr>
+            <tr>
+              <td class="wrap-anywhere">Валик малярный профи 250 мм</td>
+              <td class="pl-1.5 text-right whitespace-nowrap">1 шт</td>
+              <td class="pl-1.5 text-right whitespace-nowrap">350 ₽</td>
+              <td class="pl-1.5 text-right font-bold whitespace-nowrap">350 ₽</td>
+            </tr>
+          </tbody>
+        </table>
 
-        <div class="pt-3 border-t border-zinc-100 dark:border-zinc-900 flex justify-between items-center text-sm">
+        <div class="pt-3 border-t border-zinc-100 dark:border-zinc-900 flex flex-wrap justify-between items-center gap-x-2 text-sm">
           <span class="text-zinc-600 dark:text-zinc-400 font-sans">Итого к оплате:</span>
-          <span class="text-lg font-bold text-emerald-600 dark:text-emerald-400 font-mono">3 250 ₽</span>
+          <span class="whitespace-nowrap text-lg font-bold text-emerald-700 dark:text-emerald-400 font-mono">3 250 ₽</span>
         </div>
       </div>
     </div>

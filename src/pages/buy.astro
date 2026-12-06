@@ -10,12 +10,12 @@ import { SITE } from "@/utils/constants.js";
       <div class="mb-10 text-center">
         <h1 class="text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">Активация лицензии</h1>
         <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-          Покупка на сайте пока недоступна. По вопросам лицензии напишите на
-          <a href={`mailto:${SITE.supportEmail}`} class="underline">{SITE.supportEmail}</a>.
+          Покупка на сайте пока недоступна. По вопросам лицензии напишите на{" "}
+          <a href={`mailto:${SITE.supportEmail}`} class="underline wrap-anywhere">{SITE.supportEmail}</a>.
         </p>
       </div>
 
-      <div class="rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900/50 p-6 md:p-8 shadow-xl space-y-6">
+      <div class="rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900/50 p-4 sm:p-6 md:p-8 shadow-xl space-y-6">
         <form class="space-y-6" onsubmit="return false">
           <div>
             <label for="hwid" class="block text-xs uppercase tracking-wider text-zinc-500 dark:text-zinc-400 font-mono mb-2">
@@ -26,28 +26,31 @@ import { SITE } from "@/utils/constants.js";
               name="hwid"
               type="text"
               readonly
-              placeholder="Подставится при переходе из программы"
+              aria-describedby="hwid-hint"
               class="w-full rounded-md bg-zinc-50 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 px-4 py-2.5 text-sm font-mono text-zinc-800 dark:text-zinc-200 focus:outline-none focus:border-zinc-400 dark:focus:border-zinc-700"
             />
+            <p id="hwid-hint" class="mt-2 text-xs text-zinc-600 dark:text-zinc-400">
+              Номер подставится автоматически при переходе из программы.
+            </p>
           </div>
 
-          <div class="pt-4 border-t border-zinc-200 dark:border-zinc-800 space-y-4">
-            <div class="flex justify-between text-sm">
-              <span class="text-zinc-600 dark:text-zinc-400">Лицензия:</span>
-              <span class="text-zinc-900 dark:text-zinc-100 font-medium">{SITE.name} (Навсегда)</span>
+          <dl class="pt-4 border-t border-zinc-200 dark:border-zinc-800 space-y-4">
+            <div class="flex flex-wrap justify-between gap-x-3 gap-y-1 text-sm">
+              <dt class="text-zinc-600 dark:text-zinc-400">Лицензия</dt>
+              <dd class="text-zinc-900 dark:text-zinc-100 font-medium">{SITE.name} (навсегда)</dd>
             </div>
-            <div class="flex justify-between text-sm">
-              <span class="text-zinc-600 dark:text-zinc-400">Стоимость:</span>
-              <span class="text-zinc-900 dark:text-zinc-100 font-bold font-mono text-lg">{SITE.price}</span>
+            <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-sm">
+              <dt class="text-zinc-600 dark:text-zinc-400">Стоимость</dt>
+              <dd class="whitespace-nowrap text-zinc-900 dark:text-zinc-100 font-bold font-mono text-lg">{SITE.price}</dd>
             </div>
-          </div>
+          </dl>
 
           <button type="submit" disabled class="w-full py-3 px-4 text-sm font-medium rounded-md bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400">
             Оплата пока недоступна
           </button>
         </form>
 
-        <p class="text-center text-xs text-zinc-500">
+        <p class="text-center text-xs text-zinc-500 dark:text-zinc-400">
           <a href="/privacy" class="underline">Политика обработки персональных данных</a>
         </p>
       </div>
